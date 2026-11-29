@@ -29,6 +29,11 @@ Currently \seasonalActivities.
 
 \humanfarmer
 
+\begin{boxtext}
+  The nearby forest lies silent.
+  Pruned lower branches let people see fifty~\glspl{step} clearly.
+\end{boxtext}
+
 \doula
 
 \ifnum\themp>2
@@ -44,6 +49,19 @@ Currently \seasonalActivities.
 \hag
 
 \showStdSpells
+
+\begin{boxtext}
+  \ifcase\thetemperature
+    The evergreen trees here don't let much touch the ground.
+    A little snow, and even less light.
+  \or
+    The forest floor feels half-living, half dead, and most of that life looks brown.
+    Everything smells of rot.
+  \else
+    The forest floor here makes a soft `pad, pad, pad' sound.
+    Every step has a new kind of moss.
+  \fi
+\end{boxtext}
 
 \morphcat
 
@@ -65,9 +83,72 @@ Currently \seasonalActivities.
 
 \showStdSpells
 
+\begin{boxtext}
+  Stepping past the \gls{edge},
+  \ifcase\thetemperature%
+    the current stretch of forest has two noises.
+    Above, a raven cries persistently, perhaps trying to not let the snow get the better of him.
+    Below, the slow \emph{crunch, crunch} of your feet, pusing into the snow.
+  \or
+    bushy evergreen trees make it hard to see ahead.
+    Above them, oak and ash form a web of little branches.
+    And larger trees stand above them all, forming the highest visible canopy.
+    Some places become so dark that for a moment, before your eyes adjust, it feels like night.
+  \or
+    the forest screeches with avian adverts, though it always seems louder where you walk, as if the birds want to shout at you in particular.
+  \else
+    a little trickle wanders beside you.
+    Not a stream, just a tiny line the width of your foot, travelling slowly
+    \ifcase\value{r0t3}%
+      North%
+    \or%
+      East%
+    \or%
+      South%
+    \else%
+      West%
+    \fi.
+  \fi
+\end{boxtext}
+
 \morphslug
 
 \morphhuman
+
+\begin{boxtext}
+  Over the next mile,
+  \ifcase\thetemperature%
+    the air smells sweet and
+    the ground lies perfectly flat and perfectly white.
+    Some parts lie on solid stone, but other patches of snow just melt \emph{downwards} when you step on them.
+  \or%
+    the trees appear continuously more twisted and strange, and almost geometric.
+  \or%
+    the trees become thin, revealing the \gls{ainumar} straight above.
+    Roots poke through the thin soil, as if the trees had begun some very slow footsteps.
+  \else%
+    the thick canopy above provides a welcome relief from the usual heat.
+    The harsh Sunlight becomes gentle, but continues illuminating for half a mile in all directions, despite the dense bushes.
+  \fi
+\end{boxtext}
+
+\iftoggle{judgement}{
+\ifcase\thetemperature%
+    Following the sweet smell leads to a patch of bloodwood
+    (find the entry in \textit{Judgement}, \autopageref{bloodwood}).
+  \or%
+    At the centre of the twisted trees stands a `mage oak'
+    (find the entry in \textit{Judgement}, \autopageref{mage_oak}).
+  \or%
+    Some of the protruding roots are `uproot'
+    (find the entry in \textit{Judgement}, \autopageref{uproot}).
+  \else%
+    Hiding under the shadows, a patch of \glspl{dryadsKiss} hide
+    (find the entry \autopageref{dryadsKiss}).
+\fi
+}{}
+
+\roll{Wits}{Survival} at \tn[12] reveals $1D3$ \glspl{ingredient}.
 
 \elf
 
@@ -90,6 +171,22 @@ Currently \seasonalActivities.
   \morphhorse
   \clearpage
 \fi
+
+\begin{boxtext}
+  \ifcase\thetemperature%
+    The trees have heavy clumps of snow going all the way up.
+    Any harsh steps or loud noises can promote a tiny avalanche.
+    It doesn't hurt, but the explosion of little snow-crystals blocks all vision for a solid minute.
+  \or%
+    The ground further along feels sharp as little rocks little the ground, some with sharp edges pointed straight to the gods.
+  \or%
+    The earth feels thin.
+    Smooth bones poke through, covered in yellow lichens.
+  \else%
+    Long branches cast strange shadow-puppets along the ground.
+    Some look like a crumbling building, or a face.
+  \fi
+\end{boxtext}
 
 \ifnum\thepage<14
   \clearpage\null
