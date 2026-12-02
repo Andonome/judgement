@@ -29,28 +29,67 @@ Here's a collection of \glspl{statblock}.
 \end{quotation}
 
 \begin{dlist}
-  \item
+  \item $\arabic{r6}0 \times$
   \ifnum\thetemperature=0%
-    \rations, only \mkPrice[cp]{5}.
-    \item warm clothes, only \mkPrice[cp]{80}.
+    \rations, only \mkPrice[cp]{14}.
+    \item $\arabic{r6}0 \times$
+    warm clothes, only \mkPrice[cp]{80}.
   \else%
-    \rations, only \mkPrice[cp]{2}.
-    \item \rations, only \mkPrice[cp]{2}.
+    \rations, only \mkPrice[cp]{10}.
+    \item $\arabic{r6}0 \times$
+    \rations, only \mkPrice[cp]{10}.
   \fi%
-  \item rope (15~\glspl{step}), only \mkPrice{2}.
-  \item arrows, only \mkPrice[cp]{13} each and \mkPrice{2} for a quiver.
-  \item \glspl{torch}, only \mkPrice[cp]{9}, and \mkPrice[cp]{7} for a tinder box.
-  \ifodd\day%
-    \item daggers, only \mkPrice{3}.
+  \item $\arabic{r3}0 \times$
+  \ifodd\thetemperature%
+    rope (15~\glspl{step}), only \mkPrice{2}.
   \else%
-    \item `spearfishing equipment', only \mkPrice{4}.%
+    bags of salt (+1 to \gls{harvesting}), only \mkPrice[cp]{25}.
+  \fi%
+  \item $\arabic{r6}0 \times$
+  arrows, only \mkPrice[cp]{18} each and \mkPrice{2} for a quiver.
+  \item $\arabic{r6}0 \times$
+  \glspl{torch}, only \mkPrice[cp]{9}, and \mkPrice[cp]{11} for a tinder box.
+  \item $\arabic{r2}0 \times$
+  \ifodd\day%
+    daggers, only \mkPrice{3}.
+  \else%
+    `spearfishing equipment', only \mkPrice{4}.%
     \footnote{The \glsfmttext{templeOfJustice} taxes weapons, but not fishing.}
   \fi%
 \end{dlist}
 
-Traders have $1D6\times 10$ of each item.
+\begin{quotation}
+  We'll buy any \glspl{ingredient} for \mkPrice{8}.
+\end{quotation}
 
-They'll buy \glspl{ingredient} for \mkPrice{8}.
+Roll $3D6$ and use every result.
+
+In the back of the wagons, the traders also have
+10 days' grain for their
+\ifodd\thefenestraDay horses\else oxen\fi,
+\ifodd\day%
+  blue dye
+\else%
+  red dye
+\fi%
+from the
+\ifodd\month%
+  North%
+\else%
+  South%
+\fi,
+and
+\ifodd\thetemperature%
+  chests of wool
+\else%
+  barrels of whiskey
+\fi%
+from the 
+\ifodd\month%
+  West%
+\else%
+  East%
+\fi.
 
 \humantrader
 
