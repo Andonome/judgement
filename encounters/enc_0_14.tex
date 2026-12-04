@@ -3,16 +3,15 @@
   The world has little swirls of shining movement whenever the wind dislodges more drips from the persistent rain.
 \end{boxtext}
 
-Once of these shining swirles comes from \pgls{woodspy}.
-
 \woodspy
 
-\randomize
-\ifnum\thehp<\value{r12}
+Once of these shining swirls comes from \pgls{woodspy}.
+\randomize%
+\ifnum\thehp<\value{r12}%
   The \gls{woodspy} stalks the troupe, then attacks at night.
 \else
   The \gls{woodspy} watches silently, then leaves.
 \fi
 
 \setTN{Dexterity}{Stealth}
-\act{spot the \gls{woodspy}}{Wits}{Vigilance}{\arabic{tn}}
+\act{spot the \gls{woodspy}}{Wits}{Vigilance}{\roll{Dexterity}{Stealth}}
