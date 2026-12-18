@@ -175,9 +175,15 @@ Currently \seasonalActivities.
 
 \begin{boxtext}
   \ifcase\thetemperature%
-    The trees have heavy clumps of snow going all the way up.
-    Any harsh steps or loud noises can promote a tiny avalanche.
-    It doesn't hurt, but the explosion of little snow-crystals blocks all vision for a solid minute.
+    \ifnum\day<50
+      The trees have heavy clumps of snow going all the way up.
+      Any harsh steps or loud noises can promote a tiny avalanche.
+      It doesn't hurt, but the explosion of little snow-crystals blocks all vision for a solid minute.
+    \else%
+      Sunlight opens up the low ground in the distance.
+      Beyond the flat plain, great piles of snow stand in cylinders,
+      each a little taller than a man.
+    \fi%
   \or%
     The ground further along feels sharp as little rocks little the ground, some with sharp edges pointed straight to the gods.
   \or%
@@ -188,6 +194,14 @@ Currently \seasonalActivities.
     Some look like a crumbling building, or a face.
   \fi
 \end{boxtext}
+
+\ifnum\thetemperature=0
+  \ifnum\day<50
+    \Pgls{village} once stood here.
+    The snow-cylinders have formed over the skeletons of houses.
+    People left when the ground became infertile.
+  \fi
+\fi
 
 \ifnum\thepage<14
   \clearpage\null
